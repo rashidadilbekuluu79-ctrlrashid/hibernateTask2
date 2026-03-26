@@ -41,7 +41,7 @@ public class Customer {
     @ToString.Exclude
     private List<RentInfo> rentInfos;
 
-    public Customer(String firstName, String lastName, String email, LocalDate dateOfBirth, Gender gender, String nationality, FamilyStatus familyStatus, List<RentInfo> rentInfos) {
+    public Customer(String firstName, String lastName, String email, LocalDate dateOfBirth, Gender gender, String nationality, FamilyStatus familyStatus) {
         this.firstName = firstName;
         this.lastName = lastName;
         this.email = email;

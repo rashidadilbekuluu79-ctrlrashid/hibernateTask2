@@ -42,7 +42,7 @@ public class Owner {
     @ToString.Exclude
     private List<House> houses;
 
-    public Owner(String firstName, String lastName, String email, LocalDate dateOfBirth, Gender gender, List<Agency> agencies, List<RentInfo> rentInfos, List<House> houses) {
+    public Owner(String firstName, String lastName, String email, LocalDate dateOfBirth, Gender gender) {
         this.firstName = firstName;
         this.lastName = lastName;
         this.email = email;

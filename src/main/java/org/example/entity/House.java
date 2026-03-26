@@ -41,7 +41,7 @@ public class House {
     @ToString.Exclude
     private Owner owner;
 
-    public House(HouseType houseType, BigDecimal price, double rating, String description, int room, boolean furniture, Address address, Owner owner) {
+    public House(HouseType houseType, BigDecimal price, double rating, String description, int room, boolean furniture) {
         this.houseType = houseType;
         this.price = price;
         this.rating = rating;
